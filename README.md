@@ -34,6 +34,16 @@ A stereo discrete class AB power amplifier based on Rod Elliott's [ESP Project 3
 - **Q22:** use a **BC556** instead of the BC327. The stacked relay flyback clamps can exceed the BC327's 45 V V<sub>CEO</sub>.
 - **Fuse clips:** the footprint fits the Littelfuse **01110005MR** (inline legs), not the 01110501Z.
 - **Driver/bias thermal bar:** the TO-126 backs are live (collector). Insulate the aluminium bar with Kapton or mica.
+- Some details of the schematic no longer reflect the final spec (will update the schematic soon).
+- **Footprint placements:** placement of some components makes for hard access to connections. Will be fixed in v1.1.
+- **"Difficult" footprints:** the TO-92 transistors use a footprint with straight terminals, making the holes very close together and harder to solder. Ideally v1.1 will use a more solder friendly footprint.
+
+
+## To do:
+
+- [ ] 3D model for an enclosure (in progress)
+- [ ] Address the [known issues](#known-issues-v10)
+
 
 ## Safety
 
