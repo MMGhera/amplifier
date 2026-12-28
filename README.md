@@ -32,7 +32,7 @@ A stereo discrete class AB power amplifier based on Rod Elliott's [ESP Project 3
 
 - **RV1 (volume) is wired in reverse:** the source is on pin 1 and GND on pin 3, so clockwise turns the volume down and the log taper is inverted. This will be fixed in v1.1.
 - **Q22:** use a **BC556** instead of the BC327. The stacked relay flyback clamps can exceed the BC327's 45 V V<sub>CEO</sub>.
-- **Fuse clips:** the footprint fits the Littelfuse **01110005MR** (inline legs), not the 01110501Z.
+- **Fuse clips:** the footprint fits the Littelfuse **01110005MR** (inline legs), not the 01110501Z; in the current design they are very close together and risk shorting. I got around that by covering them with Kapton tape. Will be fixed in v1.1.
 - **Driver/bias thermal bar:** the TO-126 backs are live (collector). Insulate the aluminium bar with Kapton or mica.
 - Some details of the schematic no longer reflect the final spec (will update the schematic soon).
 - **Footprint placements:** placement of some components makes for hard access to connections. Will be fixed in v1.1.
